@@ -21,7 +21,7 @@ export function Navbar() {
     { label: 'Testimoni', href: '#testimoni' },
   ];
 
-  const whatsappLink = 'https://wa.me/6282135985136';
+  const whatsappLink = 'https://wa.me/6282135985136?text=Halo%20Selamat%20datang%20di%20DudeShopSolo%0ANama%3A%20%0APesanan%3A%20Tumpeng%20Nasi%20Kuning%0APorsi%3A%20%0ATanggal%3A%20%0AJam%20Diambil%3A%20%0ACatatan%20lain%3A%20';
 
   return (
     <>
